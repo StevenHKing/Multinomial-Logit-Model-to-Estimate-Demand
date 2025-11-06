@@ -41,3 +41,10 @@ This project illustrates practical understanding of:
 - Quantitative methods used in marketing analytics, pricing, and consulting
 
 > “I built and interpreted a Multinomial Logit demand model in R to estimate smartphone market shares, quantify price sensitivity, and evaluate model performance using real customer data.”
+
+![Predicted vs Actual Market Shares](market_share_plot.png)
+
+R, Econometrics, Marketing-Analytics, Discrete-Choice, Data-Science, MBA
+
+---
+*Author: Steven H. King — UC San Diego, MGT 100 Project (2025)*
